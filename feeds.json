@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/rss",
+    "emoji": "🟠"
+  },
+  {
+    "name": "CNN Top Stories",
+    "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+    "emoji": "🔴"
+  },
+  {
+    "name": "WIRED",
+    "url": "https://www.wired.com/feed/rss",
+    "emoji": "🟣"
+  }
+]
